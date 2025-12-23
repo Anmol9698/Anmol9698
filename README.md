@@ -1,8 +1,7 @@
 # 💫 About Me:
-I build complete web applications by combining intuitive frontend design with robust backend logic.
+I am a Full-Stack Developer skilled in designing, developing, and deploying scalable web applications. I have experience working on both frontend interfaces and backend systems, ensuring seamless integration, optimized performance, and secure data handling.
 
-
-## 🌐 Socials:
+# 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/anmoldeep-singh-04b608213/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:anmoldeep0911@gmail.com) 
 
 # 💻 Tech Stack:
